@@ -1,0 +1,9 @@
+# Never commit your encrypted vault or backups of it
+vault.enc
+vault.enc.tmp
+*.enc
+__pycache__/
+error.log
+
+.vscode/
+x.txt
